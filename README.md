@@ -6,7 +6,7 @@
 Klik **Open in Colab** untuk melihat kode beserta semua output-nya langsung di browser, tanpa download. Kalau Colab lambat, pakai link **nbviewer** (hanya untuk melihat, tidak bisa dijalankan).
 
 Project kelompok mata kuliah **DTSC6008001 Text Mining**.
-Kelompok 7. Anggota: Kenneth Owen Gozali, Kristanto Winata.
+Kelompok 7. Anggota: Kenneth Owen Gozali (2802402590), Kristanto Winata (2802442285).
 
 ## Masalah
 
