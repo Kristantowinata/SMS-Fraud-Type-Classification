@@ -10,8 +10,8 @@ Kelompok 7.
 
 | Nama | NIM | Kontribusi |
 |---|---|---|
-| Kenneth Owen Gozali | 2802402590 | Problem & data (topik, dataset, cleaning, EDA: No 1-3), evaluasi & analisis (No 9-11), presentasi |
-| Kristanto Winata | 2802442285 | Preprocessing, representasi teks, dan modelling TF-IDF + LR & BERT (No 4-8), slide, GitHub |
+| Kenneth Owen Gozali | 2802402590 | Problem & data (topik, dataset, cleaning, EDA: No 1-3), evaluasi & analisis (No 9-11) |
+| Kristanto Winata | 2802442285 | Preprocessing, representasi teks, dan modelling TF-IDF + LR & BERT (No 4-8), slide & presentasi, GitHub & README, deklarasi AI |
 
 ## Masalah
 
