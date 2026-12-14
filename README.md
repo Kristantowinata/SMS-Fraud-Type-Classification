@@ -1,5 +1,10 @@
 # Deteksi Jenis SMS Penipuan (SMS Fraud Type Detection)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kristantowinata/SMS-Fraud-Type-Classification/blob/main/AOL_Deteksi_SMS_Penipuan.ipynb)
+[![View on nbviewer](https://img.shields.io/badge/lihat-nbviewer-orange)](https://nbviewer.org/github/Kristantowinata/SMS-Fraud-Type-Classification/blob/main/AOL_Deteksi_SMS_Penipuan.ipynb)
+
+Klik **Open in Colab** untuk melihat kode beserta semua output-nya langsung di browser, tanpa download. Kalau Colab lambat, pakai link **nbviewer** (hanya untuk melihat, tidak bisa dijalankan).
+
 Project kelompok mata kuliah **DTSC6008001 Text Mining**.
 Kelompok 7. Anggota: Kenneth Owen Gozali, Kristanto Winata.
 
