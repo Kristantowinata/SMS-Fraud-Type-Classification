@@ -67,6 +67,6 @@ File mentah sudah disertakan di `data/raw/`. Kalau file itu dihapus, notebook No
 | BERT (fine-tuning) | 0.9548 | 0.9547 |
 
 Temuan utama:
-- BERT unggul tipis (+0,012 macro F1), tapi rentang 95% bootstrap (−0,003 s.d. +0,026) masih menyentuh 0, dan BERT sekitar 80× lebih lambat saat prediksi.
+- BERT unggul tipis (+0,012 macro F1), tapi rentang 95% bootstrap (−0,003 s.d. +0,026) masih menyentuh 0, dan BERT sekitar 200× lebih lambat saat prediksi (0,015 vs 2,9 detik untuk 995 SMS).
 - Model "curang" yang hanya melihat panjang SMS (macro F1 0,30) atau gaya + token (0,48) jauh di bawah, jadi kedua model memang memakai isi kata.
 - Stress test 166 SMS resmi bank (ExAIS): 97% (LR) dan 100% (BERT) dituduh penipuan. Model belajar "gaya SMS bank", bukan "niat menipu", karena data normal hanya berisi chat pribadi.
