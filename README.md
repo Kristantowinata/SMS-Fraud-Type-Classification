@@ -32,12 +32,11 @@ Dua model dibandingkan: **TF-IDF + Logistic Regression** dan **BERT** (`bert-bas
 | File / folder | Isi |
 |---|---|
 | `AOL_Deteksi_SMS_Penipuan.ipynb` | Notebook utama, No 1 sampai No 11, lengkap dengan output |
-| `AOL_Deteksi_SMS_Penipuan.pptx` | Slide presentasi |
 | `data/raw/` | Dataset mentah (lihat sumber di bawah) |
 | `data/processed/` | Hasil cleaning dan preprocessing, plus `split/` (train/val/test 70/15/15) |
 | `requirements.txt` | Library yang dipakai |
 
-BERT dilatih langsung di notebook dalam satu alur (bobot terbaik disimpan di memori, tidak ada file model terpisah).
+BERT dilatih langsung di notebook dalam satu alur, tanpa file model terpisah.
 
 ## Dataset
 
@@ -67,6 +66,6 @@ File mentah sudah disertakan di `data/raw/`. Kalau file itu dihapus, notebook No
 | BERT (fine-tuning) | 0.9548 | 0.9547 |
 
 Temuan utama:
-- BERT unggul tipis (+0,012 macro F1), tapi rentang 95% bootstrap (−0,003 s.d. +0,026) masih menyentuh 0, dan BERT sekitar 200× lebih lambat saat prediksi (0,015 vs 2,9 detik untuk 995 SMS).
+- BERT unggul tipis (+0,012 macro F1), tapi rentang 95% bootstrap (−0,0025 s.d. +0,026) masih menyentuh 0, dan BERT sekitar 200× lebih lambat saat prediksi (0,015 vs 2,9 detik untuk 995 SMS).
 - Model "curang" yang hanya melihat panjang SMS (macro F1 0,30) atau gaya + token (0,48) jauh di bawah, jadi kedua model memang memakai isi kata.
 - Stress test 166 SMS resmi bank (ExAIS): 97% (LR) dan 100% (BERT) dituduh penipuan. Model belajar "gaya SMS bank", bukan "niat menipu", karena data normal hanya berisi chat pribadi.
