@@ -31,13 +31,13 @@ Dua model dibandingkan: **TF-IDF + Logistic Regression** dan **BERT** (`bert-bas
 
 | File / folder | Isi |
 |---|---|
-| `AOL_Deteksi_SMS_Penipuan.ipynb` | Notebook utama, No 1 sampai No 10, lengkap dengan output |
+| `AOL_Deteksi_SMS_Penipuan.ipynb` | Notebook utama, No 1 sampai No 11, lengkap dengan output |
 | `AOL_Deteksi_SMS_Penipuan.pptx` | Slide presentasi |
 | `data/raw/` | Dataset mentah (lihat sumber di bawah) |
 | `data/processed/` | Hasil cleaning dan preprocessing, plus `split/` (train/val/test 70/15/15) |
 | `requirements.txt` | Library yang dipakai |
 
-Folder `model_bert/` (bobot BERT, sekitar 440 MB) **tidak** ikut di repo karena terlalu besar. Kalau folder itu tidak ada, notebook akan melatih BERT dari awal.
+BERT dilatih langsung di notebook dalam satu alur (bobot terbaik disimpan di memori, tidak ada file model terpisah).
 
 ## Dataset
 
